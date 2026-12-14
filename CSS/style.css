@@ -1,0 +1,3770 @@
+/* ========================================
+   UNIVERSAL SELECTOR
+======================================== */
+
+* {
+    font-family: "Geist", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   GEIST FONT
+======================================== */
+
+@font-face {
+    font-family: "Geist";
+
+    src: url("../font/Geist/Geist-VariableFont_wght.ttf")
+         format("truetype");
+
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+
+/* ========================================
+   UNIVERSAL SELECTOR
+======================================== */
+
+* {
+    font-family: "Geist", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   NEXLAP COLORS
+======================================== */
+
+:root {
+    /* Designer-approved core colors */
+    --nexlap-black: #0b0d10;
+    --nexlap-white: #ffffff;
+    --nexlap-gray: #f5f7fa;
+    --nexlap-teal: #007c91;
+
+    /* Supporting UI colors */
+    --nexlap-teal-hover: #006b7d;
+    --nexlap-icon: #5c5c5c;
+}
+
+
+/* ========================================
+   BASIC SETUP
+======================================== */
+
+body {
+    color: var(--nexlap-black);
+    background-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   NEXLAP TEXT COLOR
+======================================== */
+
+.text-nexlap {
+    color: var(--nexlap-teal);
+}
+
+
+/* ========================================
+   START HEADER
+======================================== */
+
+.navbar {
+    min-height: 68px;
+}
+
+
+/* Brand Logo */
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+
+/* Hamburger Button */
+
+.navbar-toggler {
+    padding: 4px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+
+/* Navigation Links */
+
+.navbar .nav-link {
+    color: var(--nexlap-black);
+
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: color 200ms ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: var(--nexlap-teal);
+}
+
+
+/* Language Switcher */
+
+.language-switch {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.language-switch a:hover,
+.language-switch a:focus {
+    color: var(--nexlap-teal) !important;
+}
+
+
+/* ========================================
+   WISHLIST AND CART ICONS
+======================================== */
+
+.nav-icon-group {
+    padding-top: 3px;
+}
+
+.nav-action-icon {
+    position: relative;
+
+    width: 29px;
+    height: 31px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--nexlap-icon);
+    background-color: transparent;
+
+    font-size: 20px;
+    line-height: 1;
+
+    text-decoration: none;
+
+    transition: color 200ms ease;
+}
+
+.nav-action-icon:hover,
+.nav-action-icon:focus {
+    color: var(--nexlap-teal);
+}
+
+
+/* Wishlist and Cart Count */
+
+.icon-count {
+    position: absolute;
+
+    top: -6px;
+    right: -7px;
+
+    min-width: 17px;
+    height: 17px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 4px;
+
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-teal);
+
+    border: 2px solid var(--nexlap-white);
+    border-radius: 20px;
+
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+
+/* ========================================
+   NEXLAP BUTTON
+======================================== */
+
+.btn-nexlap {
+    width: auto;
+
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-teal);
+    border-color: var(--nexlap-teal);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 6px;
+
+    white-space: nowrap;
+
+    transition:
+        background-color 200ms ease,
+        border-color 200ms ease;
+}
+
+.btn-nexlap:hover,
+.btn-nexlap:focus {
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-teal-hover);
+    border-color: var(--nexlap-teal-hover);
+}
+
+
+/* Navbar Shop Button Only */
+
+.nav-shop-button {
+    padding: 7px 13px;
+
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   TABLET AND MOBILE NAVBAR
+======================================== */
+
+@media (max-width: 991.98px) {
+
+    .navbar {
+        min-height: 64px;
+    }
+
+    .navbar-collapse {
+        padding-top: 16px;
+        padding-bottom: 8px;
+    }
+
+    .navbar-nav {
+        width: 100%;
+    }
+
+    .navbar-actions {
+        width: 100%;
+
+        gap: 14px !important;
+    }
+
+    .navbar .nav-link {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .nav-shop-button {
+        align-self: flex-start;
+    }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 575.98px) {
+
+    .navbar-brand {
+        font-size: 23px;
+    }
+
+    .language-switch {
+        font-size: 14px;
+    }
+
+    .nav-action-icon {
+        width: 28px;
+        height: 30px;
+
+        font-size: 19px;
+    }
+
+    .icon-count {
+        top: -5px;
+        right: -6px;
+
+        min-width: 16px;
+        height: 16px;
+
+        padding: 0 4px;
+
+        font-size: 9px;
+    }
+
+    .nav-shop-button {
+        padding: 5px 9px;
+
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   END HEADER
+======================================== */
+
+
+/* ========================================
+   START HERO SECTION
+======================================== */
+
+.hero-section {
+    overflow: hidden;
+
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+}
+
+
+/* ========================================
+   HERO CONTENT
+======================================== */
+
+.hero-content {
+    max-width: 560px;
+}
+
+
+/* Hero Label */
+
+.hero-label {
+    color: var(--nexlap-teal);
+
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+
+/* Hero Heading */
+
+.hero-title {
+    color: var(--nexlap-white);
+
+    font-size: clamp(38px, 4vw, 58px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+
+/* Hero Description */
+
+.hero-description {
+    max-width: 520px;
+
+    color: #b8bec7;
+
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   HERO BUTTONS
+======================================== */
+
+.hero-section .btn {
+    width: auto;
+
+    flex: 0 0 auto;
+
+    white-space: nowrap;
+}
+
+
+/* Secondary Button */
+
+.hero-section .btn-outline-light {
+    color: var(--nexlap-white);
+    background-color: transparent;
+
+    border-color: rgba(255, 255, 255, 0.65);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 6px;
+}
+
+
+.hero-section .btn-outline-light:hover,
+.hero-section .btn-outline-light:focus {
+    color: var(--nexlap-black);
+    background-color: var(--nexlap-white);
+
+    border-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   HERO IMAGE WRAPPER
+======================================== */
+
+.hero-image-wrap {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    overflow: visible;
+}
+
+
+/* ========================================
+   HERO IMAGE
+======================================== */
+
+.hero-image {
+    width: 115%;
+    max-width: 820px;
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+
+    transform: translateX(25px);
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 991.98px) {
+
+    .hero-content {
+        max-width: 650px;
+    }
+
+
+    .hero-image-wrap {
+        justify-content: center;
+    }
+
+
+    .hero-image {
+        width: 100%;
+        max-width: 680px;
+
+        transform: none;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 575.98px) {
+
+    .hero-title {
+        font-size: 36px;
+
+        letter-spacing: -1.5px;
+    }
+
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    .hero-image {
+        width: 100%;
+        max-width: 500px;
+    }
+
+
+    .hero-section .btn {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ========================================
+   END HERO SECTION
+======================================== */
+
+
+/* ========================================
+   START SHOP BY USE SECTION
+======================================== */
+
+.shop-use-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* Section Heading */
+
+.section-label {
+    color: var(--nexlap-teal);
+
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.section-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.section-description {
+    max-width: 620px;
+
+    color: #667085;
+
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.section-link {
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.section-link:hover,
+.section-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* Use Case Card */
+
+.use-card {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.use-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 14px 30px rgba(11, 13, 16, 0.08);
+}
+
+
+/* Card Image */
+
+.use-card-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Card Icon */
+
+.use-card-icon-box {
+    background-color: var(--nexlap-white);
+}
+
+.use-card-icon {
+    color: var(--nexlap-teal);
+
+    font-size: 30px;
+    /* line-height: 1; */
+}
+
+
+/* Card Content */
+
+.use-card .card-body {
+    background-color: var(--nexlap-white);
+}
+
+.use-title {
+    color: var(--nexlap-black);
+
+    font-size: 22px;
+}
+
+.use-description {
+    color: #667085;
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.use-link {
+    display: inline-flex;
+    align-items: center;
+
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+.use-link:hover {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   END SHOP BY USE SECTION
+======================================== */
+
+
+/* ========================================
+   START FEATURED LAPTOPS SECTION
+======================================== */
+
+.featured-section {
+    background-color: var(--nexlap-gray) !important;
+}
+
+
+/* Product Card */
+
+.product-card {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 14px 30px rgba(11, 13, 16, 0.08);
+}
+
+
+/* Product Image */
+
+.product-image-link {
+    display: block;
+}
+
+.product-image-box {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    background-color: var(--nexlap-white);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform 250ms ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.03);
+}
+
+
+/* Product Content */
+
+.product-brand {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.product-title {
+    color: var(--nexlap-black);
+
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.product-title a {
+    color: var(--nexlap-black);
+}
+
+.product-title a:hover,
+.product-title a:focus {
+    color: var(--nexlap-teal);
+}
+
+.product-price {
+    color: var(--nexlap-teal);
+
+    font-size: 16px;
+}
+
+.product-use {
+    color: #475467;
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.product-status {
+    color: #667085;
+
+    font-size: 13px;
+}
+
+.product-link {
+    display: inline-flex;
+    align-items: center;
+
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+.product-link:hover,
+.product-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   END FEATURED LAPTOPS SECTION
+======================================== */
+
+/* ========================================
+   START BRANDS SECTION
+======================================== */
+
+.brands-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* Brand Item */
+
+.brand-item {
+    min-height: 110px;
+
+    padding: 16px;
+
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        color 200ms ease,
+        background-color 200ms ease,
+        border-color 200ms ease,
+        transform 200ms ease;
+}
+
+.brand-item:hover,
+.brand-item:focus {
+    color: var(--nexlap-teal);
+    background-color: var(--nexlap-gray);
+    border-color: var(--nexlap-teal);
+
+    transform: translateY(-3px);
+}
+
+
+/* Normal Brand Logos */
+
+.brand-logo {
+    display: block;
+
+    width: auto;
+    max-width: 130px;
+    max-height: 42px;
+
+    object-fit: contain;
+}
+
+
+/* ASUS Logo*/
+
+.brand-logo-asus {
+    width: 240px;
+    height: auto;
+
+    max-width: none;
+    max-height: none;
+}
+
+
+/* Dell Text Logo */
+
+.brand-name-dell {
+    color: #0672ce;
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+
+    letter-spacing: 1px;
+}
+
+
+/* Apple Text Logo */
+
+.brand-name-apple {
+    color: #0b0d10;
+
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+
+/* Apple Icon */
+
+.brand-name-apple .fa-apple {
+    font-size: 32px;
+}
+
+
+/* Dell and Apple Hover */
+
+.brand-item:hover .brand-name-dell,
+.brand-item:focus .brand-name-dell,
+.brand-item:hover .brand-name-apple,
+.brand-item:focus .brand-name-apple {
+    color: var(--nexlap-teal);
+}
+
+/* hp */
+.brand-logo-hp {
+    width: 80px;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+/* ========================================
+   END BRANDS SECTION
+======================================== */
+
+
+/* ========================================
+   START HOW TO ORDER PAGE
+======================================== */
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.order-page-header {
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.order-page-title {
+    max-width: 820px;
+
+    color: var(--nexlap-black);
+
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+
+.order-page-description {
+    max-width: 720px;
+
+    color: #667085;
+
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+
+.order-page-help-link {
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+
+.order-page-help-link:hover,
+.order-page-help-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   ORDER PROCESS SECTION
+======================================== */
+
+.order-process-page-section {
+    background-color: var(--nexlap-white);
+}
+
+
+.order-process-page-heading {
+    max-width: 680px;
+}
+
+
+.order-process-page-title {
+    color: var(--nexlap-black);
+
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+
+.order-process-page-description {
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   ORDER STEP
+======================================== */
+
+.order-process-item {
+    position: relative;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+
+.order-process-item + .order-process-item {
+    margin-top: 14px;
+}
+
+
+.order-process-item:hover {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 10px 24px rgba(11, 13, 16, 0.06);
+}
+
+
+/* Number */
+
+.order-process-number {
+    width: 48px;
+    height: 48px;
+
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Icon */
+
+.order-process-icon {
+    width: 32px;
+    height: 32px;
+
+    color: var(--nexlap-teal);
+    background-color: rgba(0, 124, 145, 0.1);
+
+    border-radius: 50%;
+
+    font-size: 13px;
+}
+
+
+/* Label */
+
+.order-process-label {
+    color: var(--nexlap-teal);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* Title */
+
+.order-process-item-title {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+    line-height: 1.35;
+}
+
+
+/* Description */
+
+.order-process-item-description {
+    max-width: 650px;
+
+    color: #667085;
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+
+/* Link */
+
+.order-process-link {
+    color: var(--nexlap-teal);
+
+    font-size: 13px;
+}
+
+
+.order-process-link:hover,
+.order-process-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* Important Note */
+
+.order-process-note {
+    max-width: 560px;
+
+    padding: 10px 12px;
+
+    color: #475467;
+    background-color: var(--nexlap-gray);
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+.order-process-note i {
+    color: var(--nexlap-teal);
+}
+
+
+/* ========================================
+   INFO SIDEBAR
+======================================== */
+
+.order-info-sidebar {
+    position: sticky;
+
+    top: 24px;
+}
+
+
+/* Info Card */
+
+.order-info-card {
+    background-color: var(--nexlap-gray);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+
+.order-info-label {
+    color: var(--nexlap-teal);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+.order-info-title {
+    color: var(--nexlap-black);
+
+    font-size: 23px;
+    line-height: 1.35;
+}
+
+
+.order-info-item + .order-info-item {
+    margin-top: 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid #dfe3e8;
+}
+
+
+.order-info-icon {
+    width: 36px;
+    height: 36px;
+
+    color: var(--nexlap-teal);
+    background-color: var(--nexlap-white);
+
+    border-radius: 50%;
+
+    font-size: 13px;
+}
+
+
+.order-info-item-title {
+    color: var(--nexlap-black);
+
+    font-size: 14px;
+}
+
+
+.order-info-item-text {
+    color: #667085;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   SUPPORT CARD
+======================================== */
+
+.order-support-card {
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+
+    border-radius: 8px;
+}
+
+
+.order-support-card-icon {
+    width: 44px;
+    height: 44px;
+
+    color: var(--nexlap-black);
+    background-color: var(--nexlap-white);
+
+    border-radius: 50%;
+
+    font-size: 16px;
+}
+
+
+.order-support-card-label {
+    color: var(--nexlap-teal);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+.order-support-card-title {
+    color: var(--nexlap-white);
+
+    font-size: 23px;
+    line-height: 1.35;
+}
+
+
+.order-support-card-description {
+    color: #b6bec9;
+
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   FINAL CTA
+======================================== */
+
+.order-final-section {
+    background-color: var(--nexlap-gray);
+}
+
+
+.order-final-panel {
+    background-color: var(--nexlap-black);
+
+    border-radius: 8px;
+}
+
+
+.order-final-label {
+    color: var(--nexlap-teal);
+
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+.order-final-title {
+    color: var(--nexlap-white);
+
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+
+.order-final-description {
+    max-width: 650px;
+
+    color: #b6bec9;
+
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   END HOW TO ORDER PAGE
+======================================== */
+
+
+/* ========================================
+   START CONTACT SECTION
+======================================== */
+
+.contact-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* Contact Panel */
+
+.contact-panel {
+    background-color: var(--nexlap-gray);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+
+/* Contact Content */
+
+.contact-title {
+    max-width: 520px;
+
+    color: var(--nexlap-black);
+
+    font-size: clamp(30px, 3vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.contact-description {
+    max-width: 560px;
+
+    color: #667085;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* Secondary Button */
+
+.contact-section .btn-outline-dark {
+    color: var(--nexlap-black);
+    background-color: transparent;
+    border-color: var(--nexlap-black);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 6px;
+}
+
+.contact-section .btn-outline-dark:hover,
+.contact-section .btn-outline-dark:focus {
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+    border-color: var(--nexlap-black);
+}
+
+
+/* Contact Details */
+
+.contact-details {
+    border-top: 1px solid #d9dee5;
+}
+
+.contact-item {
+    color: var(--nexlap-black);
+
+    border-bottom: 1px solid #d9dee5;
+
+    transition: color 200ms ease;
+}
+
+a.contact-item:hover,
+a.contact-item:focus {
+    color: var(--nexlap-teal);
+}
+
+
+/* Contact Icon */
+
+.contact-icon {
+    width: 44px;
+    height: 44px;
+
+    color: var(--nexlap-teal);
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #d9dee5;
+    border-radius: 6px;
+
+    font-size: 17px;
+}
+
+
+/* Contact Text */
+
+.contact-label {
+    color: #667085;
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.contact-value {
+    color: inherit;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   END CONTACT SECTION
+======================================== */
+
+/* ========================================
+   START FOOTER
+======================================== */
+
+.site-footer {
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+}
+
+
+/* Footer Logo */
+
+.footer-logo {
+    color: var(--nexlap-white);
+
+    font-size: 28px;
+    line-height: 1;
+
+    letter-spacing: -1px;
+}
+
+.footer-logo:hover,
+.footer-logo:focus {
+    color: var(--nexlap-white);
+}
+
+
+/* Footer Brand Content */
+
+.footer-description {
+    max-width: 360px;
+
+    color: #aeb6c2;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.footer-tagline {
+    color: var(--nexlap-white);
+
+    font-size: 14px;
+}
+
+
+/* Footer Headings */
+
+.footer-heading {
+    color: var(--nexlap-white);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Footer Navigation Links */
+
+.footer-link {
+    color: #aeb6c2;
+
+    font-size: 15px;
+
+    transition:
+        color 200ms ease,
+        padding-left 200ms ease;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+    color: var(--nexlap-teal);
+
+    padding-left: 4px;
+}
+
+
+/* Footer Contact Details */
+
+.footer-contact {
+    color: #aeb6c2;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    transition: color 200ms ease;
+}
+
+a.footer-contact:hover,
+a.footer-contact:focus {
+    color: var(--nexlap-teal);
+}
+
+.footer-contact-icon {
+    width: 20px;
+
+    color: var(--nexlap-teal);
+
+    font-size: 15px;
+    text-align: center;
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+    color: #89929f;
+
+    border-top: 1px solid #292f36;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   END FOOTER
+======================================== */
+
+/* ========================================
+   START LAPTOPS PAGE
+======================================== */
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.laptops-page-header {
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.laptops-page-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(38px, 5vw, 56px);
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+}
+
+
+.laptops-page-description {
+    max-width: 650px;
+
+    color: #667085;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+.laptops-help-link {
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+
+.laptops-help-link:hover,
+.laptops-help-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   LISTING SECTION
+======================================== */
+
+.laptops-listing-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   TOOLBAR
+======================================== */
+
+.listing-result-count {
+    color: #667085;
+
+    font-size: 14px;
+}
+
+
+.listing-filter-button {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.listing-sort-label {
+    color: var(--nexlap-black);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+.listing-sort-select {
+    width: 180px;
+
+    font-size: 13px;
+}
+
+
+.listing-sort-select:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+/* ========================================
+   FILTER SIDEBAR
+======================================== */
+
+.filter-sidebar {
+    position: sticky;
+
+    top: 24px;
+
+    padding: 22px;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+
+.filter-title {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+}
+
+
+.filter-clear-button {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+.filter-clear-button:hover,
+.filter-clear-button:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+.filter-group-title {
+    color: var(--nexlap-black);
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   CHECKBOX
+======================================== */
+
+.filter-group .form-check-label {
+    color: #475467;
+
+    font-size: 14px;
+
+    cursor: pointer;
+}
+
+
+.filter-group .form-check-input {
+    border-color: #d0d5dd;
+
+    cursor: pointer;
+}
+
+
+.filter-group .form-check-input:checked {
+    background-color: var(--nexlap-teal);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+.filter-group .form-check-input:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+/* ========================================
+   PRICE FILTER
+======================================== */
+
+.filter-price-input {
+    min-height: 40px;
+
+    color: var(--nexlap-black);
+
+    border-color: #d0d5dd;
+    border-radius: 6px;
+
+    font-size: 13px;
+}
+
+
+.filter-price-input:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+.filter-apply-button {
+    padding: 9px 14px;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   PRODUCT CARD
+======================================== */
+
+.listing-product-card {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+
+.listing-product-card:hover {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 12px 28px rgba(11, 13, 16, 0.08);
+}
+
+
+/* ========================================
+   PRODUCT IMAGE
+======================================== */
+
+.listing-product-image-box {
+    position: relative;
+
+    width: 100%;
+    height: 210px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    overflow: hidden;
+
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.listing-product-image {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+
+    transition:
+        transform 200ms ease;
+}
+
+
+.listing-product-card:hover
+.listing-product-image {
+    transform: scale(1.03);
+}
+
+
+/* ========================================
+   WISHLIST
+======================================== */
+
+.listing-wishlist-button {
+    position: absolute;
+
+    top: 14px;
+    right: 14px;
+
+    width: 36px;
+    height: 36px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #475467;
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #d9dee5;
+    border-radius: 50%;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        color 200ms ease,
+        border-color 200ms ease,
+        background-color 200ms ease;
+}
+
+
+.listing-wishlist-button:hover,
+.listing-wishlist-button:focus {
+    color: var(--nexlap-teal);
+
+    background-color: var(--nexlap-white);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+/* ========================================
+   PRODUCT INFORMATION
+======================================== */
+
+.listing-product-brand {
+    color: var(--nexlap-teal);
+
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+.listing-product-title {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+
+.listing-product-price {
+    color: #475467;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   PRODUCT ACTIONS
+======================================== */
+
+.listing-product-actions {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: nowrap;
+
+    align-items: stretch;
+
+    gap: 8px;
+}
+
+
+.listing-product-actions .btn {
+    flex: 1 1 0;
+
+    width: 50%;
+    min-width: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    padding: 9px 6px;
+
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   ADD TO CART
+======================================== */
+
+.listing-cart-button {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-teal);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+.listing-cart-button:hover,
+.listing-cart-button:focus {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-teal-hover);
+
+    border-color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   MORE DETAILS
+======================================== */
+
+.listing-details-button {
+    color: var(--nexlap-black);
+
+    background-color: var(--nexlap-white);
+
+    border-color: #d0d5dd;
+
+    transition:
+        color 200ms ease,
+        background-color 200ms ease,
+        border-color 200ms ease;
+}
+
+
+.listing-details-button:hover,
+.listing-details-button:focus {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-black);
+
+    border-color: var(--nexlap-black);
+}
+
+
+/* ========================================
+   EMPTY RESULT
+======================================== */
+
+.listing-empty-state {
+    width: 100%;
+}
+
+
+.listing-empty-icon {
+    color: #98a2b3;
+
+    font-size: 36px;
+}
+
+
+.listing-empty-title {
+    color: var(--nexlap-black);
+
+    font-size: 22px;
+}
+
+
+.listing-empty-text {
+    color: #667085;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   PAGINATION
+======================================== */
+
+.laptops-pagination {
+    width: 100%;
+}
+
+
+.laptops-pagination .pagination {
+    display: flex;
+
+    flex-wrap: wrap;
+}
+
+
+.laptops-pagination .page-link {
+    min-width: 36px;
+    height: 36px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 10px;
+
+    color: #475467;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: none;
+}
+
+
+.laptops-pagination .page-link:hover,
+.laptops-pagination .page-link:focus {
+    color: var(--nexlap-teal);
+
+    background-color: var(--nexlap-white);
+
+    border-color: var(--nexlap-teal);
+
+    box-shadow: none;
+}
+
+
+.laptops-pagination
+.page-item.active
+.page-link {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-teal);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+.laptops-pagination
+.page-item.disabled
+.page-link {
+    color: #98a2b3;
+
+    background-color: var(--nexlap-white);
+
+    border-color: #e5e7eb;
+
+    cursor: default;
+}
+
+
+/* ========================================
+   OFFCANVAS
+======================================== */
+
+#filterOffcanvas {
+    width: 340px;
+}
+
+
+#filterOffcanvas .offcanvas-title {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 991.98px) {
+
+    .listing-product-image-box {
+        height: 220px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 575.98px) {
+
+    .laptops-page-title {
+        font-size: 32px;
+
+        letter-spacing: -1.5px;
+    }
+
+
+    .laptops-page-description {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    .laptops-help-link {
+        font-size: 12px;
+    }
+
+
+    .listing-sort-select {
+        width: 165px;
+
+        font-size: 12px;
+    }
+
+
+    .listing-sort-label {
+        font-size: 12px;
+    }
+
+
+    .listing-result-count {
+        font-size: 12px;
+    }
+
+
+    .listing-product-image-box {
+        height: 210px;
+
+        padding: 20px;
+    }
+
+
+    .listing-product-title {
+        font-size: 19px;
+    }
+
+
+    .listing-product-price {
+        font-size: 13px;
+    }
+
+
+    /* Mobile Buttons */
+
+    .listing-product-actions {
+        width: 100%;
+
+        gap: 6px;
+    }
+
+
+    .listing-product-actions .btn {
+        flex: 1 1 0;
+
+        width: 50%;
+
+        padding: 10px 4px;
+
+        font-size: 10px;
+    }
+
+
+    .listing-product-actions
+    .listing-cart-button i {
+        margin-right: 2px !important;
+    }
+
+
+    /* Wishlist */
+
+    .listing-wishlist-button {
+        top: 12px;
+        right: 12px;
+
+        width: 34px;
+        height: 34px;
+
+        font-size: 15px;
+    }
+
+
+    /* Pagination */
+
+    .laptops-pagination {
+        margin-top: 36px !important;
+    }
+
+
+    .laptops-pagination .page-link {
+        min-width: 34px;
+        height: 34px;
+
+        padding: 0 8px;
+
+        font-size: 12px;
+    }
+
+
+    /* Filter Offcanvas */
+
+    #filterOffcanvas {
+        width: 90%;
+        max-width: 340px;
+    }
+
+}
+
+
+/* ========================================
+   VERY SMALL MOBILE
+======================================== */
+
+@media (max-width: 359.98px) {
+
+    .listing-product-actions {
+        gap: 5px;
+    }
+
+
+    .listing-product-actions .btn {
+        padding: 9px 2px;
+
+        font-size: 9px;
+    }
+
+}
+
+
+/* ========================================
+   END LAPTOPS PAGE
+======================================== */
+
+/* ========================================
+   START CHECKOUT PAGE
+======================================== */
+
+
+/* Page Header */
+
+.checkout-page-header {
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.checkout-page-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.checkout-page-description {
+    max-width: 650px;
+
+    color: #667085;
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* Checkout Section */
+
+.checkout-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* Shared Panel */
+
+.checkout-panel,
+.checkout-summary {
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.checkout-panel-title,
+.checkout-summary-title {
+    color: var(--nexlap-black);
+
+    font-size: 21px;
+}
+
+.checkout-panel-description {
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* Selected Product */
+
+.checkout-change-link {
+    color: var(--nexlap-teal);
+
+    font-size: 13px;
+}
+
+.checkout-change-link:hover,
+.checkout-change-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+.checkout-product-image-box {
+    width: 100%;
+    height: 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px;
+
+    background-color: var(--nexlap-gray);
+
+    border-radius: 6px;
+}
+
+.checkout-product-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.checkout-product-brand {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.checkout-product-title {
+    color: var(--nexlap-black);
+
+    font-size: 22px;
+}
+
+.checkout-product-price {
+    color: #344054;
+
+    font-size: 14px;
+}
+
+.checkout-product-note {
+    color: #667085;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* Delivery and Pickup Options */
+
+.checkout-option {
+    color: #475467;
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #d9dee5;
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition:
+        color 200ms ease,
+        border-color 200ms ease,
+        background-color 200ms ease;
+}
+
+.checkout-option strong {
+    color: var(--nexlap-black);
+
+    font-size: 15px;
+}
+
+.checkout-option small {
+    color: #667085;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.checkout-option-icon {
+    width: 40px;
+    height: 40px;
+
+    color: var(--nexlap-teal);
+    background-color: rgba(0, 124, 145, 0.1);
+
+    border-radius: 50%;
+
+    font-size: 16px;
+}
+
+.btn-check:checked + .checkout-option {
+    background-color: rgba(0, 124, 145, 0.05);
+    border-color: var(--nexlap-teal);
+}
+
+.btn-check:focus-visible + .checkout-option {
+    box-shadow: 0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+/* Form */
+
+.checkout-form-label {
+    color: var(--nexlap-black);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.checkout-form-control {
+    min-height: 46px;
+
+    color: var(--nexlap-black);
+
+    border-color: #d0d5dd;
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+textarea.checkout-form-control {
+    min-height: auto;
+}
+
+.checkout-form-control:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+/* Order Summary */
+
+.checkout-summary {
+    position: sticky;
+    top: 24px;
+}
+
+.checkout-summary-label {
+    color: #667085;
+
+    font-size: 14px;
+}
+
+.checkout-summary-value {
+    color: var(--nexlap-black);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.checkout-summary-quantity {
+    color: #667085;
+
+    font-size: 14px;
+}
+
+.checkout-total-label {
+    color: var(--nexlap-black);
+
+    font-size: 16px;
+}
+
+.checkout-total-value {
+    color: var(--nexlap-black);
+
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.checkout-summary-notice {
+    color: #475467;
+    background-color: var(--nexlap-gray);
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.checkout-summary-notice i {
+    color: var(--nexlap-teal);
+}
+
+.checkout-back-link {
+    color: #667085;
+
+    font-size: 14px;
+}
+
+.checkout-back-link:hover,
+.checkout-back-link:focus {
+    color: var(--nexlap-teal);
+}
+
+
+/* ========================================
+   END CHECKOUT PAGE
+======================================== */
+
+
+/* ========================================
+   START SHOP BY USE PAGE
+======================================== */
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.use-page-header {
+    background-color: var(--nexlap-gray);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.use-page-title {
+    max-width: 820px;
+
+    color: var(--nexlap-black);
+
+    font-size: clamp(36px, 5vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+}
+
+
+.use-page-description {
+    max-width: 680px;
+
+    color: #667085;
+
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+
+.use-page-help-link {
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+
+.use-page-help-link:hover,
+.use-page-help-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   USE CATEGORY SECTION
+======================================== */
+
+.use-category-section {
+    background-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   CATEGORY CARD
+======================================== */
+
+.use-category-card {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+
+.use-category-card:hover {
+    border-color: var(--nexlap-teal);
+
+    box-shadow:
+        0 12px 26px rgba(11, 13, 16, 0.07);
+}
+
+
+/* ========================================
+   CATEGORY IMAGE
+======================================== */
+
+.use-category-image-box {
+    width: 100%;
+
+    /*
+        Fixed 210px မထားတော့ဘူး။
+        Card width အလိုက် image height auto ဖြစ်မယ်။
+    */
+    aspect-ratio: 12 / 5;
+
+    overflow: hidden;
+
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.use-category-image {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    /*
+        Head ကို priority ပေးမယ်
+    */
+    object-position: center top;
+
+    transition:
+        transform 250ms ease;
+}
+
+
+/*
+   ပုံတစ်ပုံချင်း positioning
+*/
+
+.use-image-study {
+    object-position: center 20%;
+}
+
+
+.use-image-office {
+    object-position: center top;
+}
+
+
+.use-image-programming {
+    object-position: left top;
+}
+
+
+.use-image-gaming {
+    object-position: center top;
+}
+
+
+.use-category-card:hover .use-category-image {
+    transform: scale(1.02);
+}
+
+
+/* ========================================
+   CATEGORY CONTENT
+======================================== */
+
+.use-category-content {
+    min-height: 230px;
+}
+
+
+/* ========================================
+   CATEGORY ICON
+======================================== */
+
+.use-category-icon {
+    width: 38px;
+    height: 38px;
+
+    color: var(--nexlap-teal);
+    background-color: rgba(0, 124, 145, 0.1);
+
+    border-radius: 50%;
+
+    font-size: 15px;
+}
+
+
+/* ========================================
+   CATEGORY LABEL
+======================================== */
+
+.use-category-label {
+    color: var(--nexlap-teal);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   CATEGORY TITLE
+======================================== */
+
+.use-category-title {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+
+/* ========================================
+   CATEGORY DESCRIPTION
+======================================== */
+
+.use-category-description {
+    color: #667085;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   FEATURE BADGE
+======================================== */
+
+.use-feature-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 5px 9px;
+
+    color: #475467;
+    background-color: var(--nexlap-gray);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   CATEGORY BUTTON
+======================================== */
+
+.use-category-button {
+    padding: 8px 13px;
+
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   HELP SECTION
+======================================== */
+
+.use-help-section {
+    background-color: var(--nexlap-gray);
+}
+
+
+.use-help-panel {
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+
+.use-help-title {
+    color: var(--nexlap-black);
+
+    font-size: 27px;
+    line-height: 1.3;
+}
+
+
+.use-help-description {
+    max-width: 650px;
+
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   END SHOP BY USE PAGE
+======================================== */
+/*  */
+/* ========================================
+   START BRANDS PAGE
+======================================== */
+
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.brands-page-header {
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brands-page-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.brands-page-description {
+    max-width: 680px;
+
+    color: #667085;
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.brands-page-help-link {
+    color: var(--nexlap-teal);
+
+    font-size: 15px;
+}
+
+.brands-page-help-link:hover,
+.brands-page-help-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* ========================================
+   BRAND GRID
+======================================== */
+
+.brands-grid-section {
+    background-color: var(--nexlap-white);
+}
+
+.brand-page-card {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+
+    transition:
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.brand-page-card:hover {
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 14px 30px rgba(11, 13, 16, 0.08);
+}
+
+.brand-page-card-link {
+    color: inherit;
+}
+
+
+/* ========================================
+   BRAND LOGO AREA
+======================================== */
+
+.brand-page-logo-box {
+    width: 100%;
+    height: 210px;
+
+    padding: 32px;
+
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brand-page-logo {
+    width: auto;
+    max-width: 190px;
+    height: auto;
+    max-height: 80px;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+.brand-page-logo-asus {
+    max-width: 180px;
+}
+
+.brand-page-logo-lenovo {
+    max-width: 170px;
+}
+
+.brand-page-logo-acer {
+    max-width: 170px;
+}
+
+.brand-page-logo-hp {
+    max-width: 85px;
+    max-height: 85px;
+}
+
+
+/* Dell Text Logo */
+
+.brand-page-text-logo {
+    color: var(--nexlap-black);
+
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* Apple Text Logo */
+
+.brand-page-apple-logo {
+    color: var(--nexlap-black);
+
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.brand-page-apple-logo i {
+    font-size: 48px;
+}
+
+
+/* ========================================
+   BRAND CONTENT
+======================================== */
+
+.brand-page-label {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.brand-page-name {
+    color: var(--nexlap-black);
+
+    font-size: 23px;
+    line-height: 1.3;
+}
+
+.brand-page-description {
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.brand-page-button {
+    padding: 8px 14px;
+
+    font-size: 13px;
+}
+
+
+/* ========================================
+   HELP SECTION
+======================================== */
+
+.brands-help-section {
+    background-color: var(--nexlap-gray);
+}
+
+.brands-help-panel {
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.brands-help-title {
+    color: var(--nexlap-black);
+
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.brands-help-description {
+    max-width: 650px;
+
+    color: #667085;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   END BRANDS PAGE
+======================================== */
+
+/* ========================================
+   START SUPPORT PAGE
+======================================== */
+
+
+/* Page Header */
+
+.support-page-header {
+    background-color: var(--nexlap-gray);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.support-page-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.support-page-description {
+    max-width: 680px;
+
+    color: #667085;
+
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.support-header-link {
+    color: var(--nexlap-teal);
+
+    font-size: 14px;
+}
+
+.support-header-link:hover,
+.support-header-link:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+
+/* Content Section */
+
+.support-content-section {
+    background-color: var(--nexlap-white);
+}
+
+.support-contact-panel,
+.support-form-panel {
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.support-panel-label {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.support-panel-title {
+    color: var(--nexlap-black);
+
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+.support-panel-description {
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* Contact Items */
+
+.support-contact-item {
+    color: var(--nexlap-black);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.support-contact-item:last-child {
+    border-bottom: 0;
+}
+
+a.support-contact-item:hover,
+a.support-contact-item:focus {
+    color: var(--nexlap-teal);
+}
+
+.support-contact-icon {
+    width: 42px;
+    height: 42px;
+
+    color: var(--nexlap-teal);
+    background-color: rgba(0, 124, 145, 0.1);
+
+    border-radius: 50%;
+
+    font-size: 16px;
+}
+
+.support-contact-label {
+    color: #667085;
+
+    font-size: 12px;
+}
+
+.support-contact-value {
+    font-size: 14px;
+}
+
+
+/* Order Status Panel */
+
+.support-order-panel {
+    color: var(--nexlap-white);
+    background-color: var(--nexlap-black);
+
+    border-radius: 8px;
+}
+
+.support-order-icon {
+    width: 44px;
+    height: 44px;
+
+    color: var(--nexlap-black);
+    background-color: var(--nexlap-white);
+
+    border-radius: 50%;
+}
+
+.support-order-title {
+    color: var(--nexlap-white);
+
+    font-size: 18px;
+}
+
+.support-order-description {
+    color: #b6bec9;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.support-order-link {
+    color: var(--nexlap-teal);
+
+    font-size: 13px;
+}
+
+.support-order-link:hover,
+.support-order-link:focus {
+    color: var(--nexlap-white);
+}
+
+
+/* Support Form */
+
+.support-form-label {
+    color: var(--nexlap-black);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.support-form-control {
+    min-height: 46px;
+
+    color: var(--nexlap-black);
+
+    border-color: #d0d5dd;
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+textarea.support-form-control {
+    min-height: auto;
+}
+
+.support-form-control:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+
+/* FAQ Section */
+
+.support-faq-section {
+    background-color: var(--nexlap-gray);
+}
+
+.support-faq-heading {
+    max-width: 680px;
+}
+
+.support-faq-title {
+    color: var(--nexlap-black);
+
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.support-faq-description {
+    color: #667085;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* Accordion */
+
+.support-accordion .accordion-item {
+    overflow: hidden;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+}
+
+.support-accordion .accordion-item + .accordion-item {
+    margin-top: 12px;
+}
+
+.support-accordion .accordion-button {
+    color: var(--nexlap-black);
+    background-color: var(--nexlap-white);
+
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: none;
+}
+
+.support-accordion .accordion-button:not(.collapsed) {
+    color: var(--nexlap-teal);
+    background-color: rgba(0, 124, 145, 0.05);
+}
+
+.support-accordion .accordion-button:focus {
+    border-color: var(--nexlap-teal);
+
+    box-shadow: 0 0 0 3px rgba(0, 124, 145, 0.15);
+}
+
+.support-accordion .accordion-body {
+    color: #667085;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   END SUPPORT PAGE
+======================================== */
+
+
+/* ========================================
+   START PRODUCT DETAIL PAGE
+======================================== */
+
+
+/* ========================================
+   BREADCRUMB
+======================================== */
+
+.product-detail-breadcrumb {
+    background-color: var(--nexlap-white);
+}
+
+.product-detail-breadcrumb .breadcrumb {
+    font-size: 13px;
+}
+
+.product-detail-breadcrumb
+.breadcrumb-item a {
+    color: var(--nexlap-teal);
+}
+
+.product-detail-breadcrumb
+.breadcrumb-item a:hover,
+.product-detail-breadcrumb
+.breadcrumb-item a:focus {
+    color: var(--nexlap-teal-hover);
+}
+
+.product-detail-breadcrumb
+.breadcrumb-item.active {
+    color: #667085;
+}
+
+
+/* ========================================
+   PRODUCT MAIN
+======================================== */
+
+.product-detail-main {
+    background-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   PRODUCT IMAGE
+======================================== */
+
+.product-detail-image-box {
+    width: 100%;
+    height: 520px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+
+    overflow: hidden;
+
+    background-color: var(--nexlap-gray);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+
+.product-detail-image {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* ========================================
+   PRODUCT INFO
+======================================== */
+
+.product-detail-info {
+    width: 100%;
+    max-width: 560px;
+
+    padding-top: 10px;
+}
+
+
+.product-detail-brand {
+    color: var(--nexlap-teal);
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+}
+
+
+.product-detail-title {
+    color: var(--nexlap-black);
+
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.1;
+
+    letter-spacing: -1.5px;
+}
+
+
+.product-detail-price {
+    color: var(--nexlap-black);
+
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   USE TAGS
+======================================== */
+
+.product-use-tags {
+    min-height: 30px;
+}
+
+
+.product-use-tag,
+.product-best-for-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 12px;
+
+    color: var(--nexlap-teal);
+
+    background-color: rgba(0, 124, 145, 0.08);
+
+    border: 1px solid rgba(0, 124, 145, 0.18);
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   STOCK NOTE
+======================================== */
+
+.product-stock-note {
+    background-color: var(--nexlap-gray);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+
+.product-stock-icon {
+    color: var(--nexlap-teal);
+}
+
+
+/* ========================================
+   PRODUCT ACTIONS
+======================================== */
+
+.product-detail-actions {
+    width: 100%;
+}
+
+
+.product-detail-actions .btn {
+    min-height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 6px;
+}
+
+
+.product-detail-cart-button {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-teal);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+.product-detail-cart-button:hover,
+.product-detail-cart-button:focus {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-teal-hover);
+
+    border-color: var(--nexlap-teal-hover);
+}
+
+
+.product-detail-wishlist-button {
+    color: var(--nexlap-black);
+
+    background-color: var(--nexlap-white);
+
+    border-color: #d0d5dd;
+}
+
+
+.product-detail-wishlist-button:hover,
+.product-detail-wishlist-button:focus {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-black);
+
+    border-color: var(--nexlap-black);
+}
+
+
+/* ========================================
+   QUICK INFO
+======================================== */
+
+.product-detail-quick-info {
+    color: var(--nexlap-black);
+}
+
+
+.product-detail-quick-info i {
+    color: var(--nexlap-teal);
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   SPECIFICATIONS
+======================================== */
+
+.product-specifications {
+    background-color: var(--nexlap-gray);
+
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+.product-specifications h2 {
+    color: var(--nexlap-black);
+
+    font-size: 32px;
+}
+
+
+.product-specs-list {
+    padding: 8px 24px;
+
+    background-color: var(--nexlap-white);
+
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+
+.product-spec-row {
+    min-height: 58px;
+
+    align-items: center;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   BEST FOR
+======================================== */
+
+.product-best-for {
+    background-color: var(--nexlap-white);
+}
+
+
+.product-best-for h2 {
+    color: var(--nexlap-black);
+
+    font-size: 30px;
+}
+
+
+/* ========================================
+   SUPPORT CTA
+======================================== */
+
+.product-support-section {
+    background-color: var(--nexlap-white);
+}
+
+
+.product-support-box {
+    color: var(--nexlap-white);
+
+    background-color: var(--nexlap-black);
+
+    border-radius: 10px;
+}
+
+
+.product-support-box
+.section-label {
+    color: #55c6d7;
+}
+
+
+.product-support-box h2 {
+    color: var(--nexlap-white);
+
+    font-size: 30px;
+}
+
+
+.product-support-box p {
+    color: #c7cbd1;
+}
+
+
+.product-support-box
+.btn-light {
+    color: var(--nexlap-black);
+
+    font-weight: 600;
+}
+
+
+.product-support-box
+.btn-outline-light {
+    font-weight: 600;
+}
+
+
+/* ========================================
+   PRODUCT NOT FOUND
+======================================== */
+
+.product-not-found {
+    min-height: 500px;
+
+    background-color: var(--nexlap-white);
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 991.98px) {
+
+    .product-detail-image-box {
+        height: 440px;
+
+        padding: 32px;
+    }
+
+
+    .product-detail-info {
+        max-width: 100%;
+
+        padding-top: 0;
+    }
+
+
+    .product-detail-title {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 575.98px) {
+
+    .product-detail-breadcrumb .breadcrumb {
+        font-size: 11px;
+    }
+
+
+    .product-detail-image-box {
+        height: 300px;
+
+        padding: 20px;
+
+        border-radius: 8px;
+    }
+
+
+    .product-detail-title {
+        font-size: 30px;
+
+        letter-spacing: -1px;
+    }
+
+
+    .product-detail-price {
+        font-size: 17px;
+    }
+
+
+    .product-detail-actions {
+        flex-direction: row !important;
+
+        gap: 6px !important;
+    }
+
+
+    .product-detail-actions .btn {
+        flex: 1 1 0;
+
+        min-width: 0;
+
+        padding: 10px 5px;
+
+        font-size: 10px;
+
+        white-space: nowrap;
+    }
+
+
+    .product-detail-actions .btn i {
+        margin-right: 4px !important;
+    }
+
+
+    .product-specifications h2,
+    .product-best-for h2,
+    .product-support-box h2 {
+        font-size: 24px;
+    }
+
+
+    .product-specs-list {
+        padding: 4px 16px;
+    }
+
+
+    .product-spec-row {
+        gap: 20px !important;
+
+        font-size: 12px;
+    }
+
+
+    .product-use-tag,
+    .product-best-for-tag {
+        padding: 6px 10px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* ========================================
+   END PRODUCT DETAIL PAGE
+======================================== */
+
+/* ========================================
+   WISHLIST ACTIVE
+======================================== */
+
+.listing-wishlist-button.is-active {
+    color: var(--nexlap-teal);
+
+    border-color: var(--nexlap-teal);
+}
+
+
+.listing-wishlist-button.is-active i {
+    color: var(--nexlap-teal);
+}
